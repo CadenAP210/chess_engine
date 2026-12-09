@@ -1,0 +1,16 @@
+[package]
+name = "chess_engine"
+version = "0.1.0"
+edition = "2024"
+description = "A bitboard chess engine written from scratch in Rust, with no dependencies"
+license = "MIT"
+
+[dependencies]
+
+[profile.release]
+codegen-units = 1
+lto = true
+panic = "abort"
+
+[profile.test]
+opt-level = 3
